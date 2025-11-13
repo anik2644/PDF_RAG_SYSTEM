@@ -1,7 +1,4 @@
-# main.py
 import os
-import numpy as np
-from dotenv import load_dotenv
 import PyPDF2
 import re
 from langgraph.graph import StateGraph, END
